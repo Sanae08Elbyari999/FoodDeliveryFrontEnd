@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "805894679472",
+    "project_id": "tp5firebase-2393b",
+    "storage_bucket": "tp5firebase-2393b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:805894679472:android:12ff21e508a1cfc96c0475",
+        "android_client_info": {
+          "package_name": "com.example.swiquaplace"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5Xh91mAV3FnmqM0kuon6PhgRd53FN9X0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
